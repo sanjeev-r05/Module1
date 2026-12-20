@@ -17,9 +17,9 @@ To write a Python program to check whether the given number is **even** or **odd
 if a % 2 == 0:
     print("EVEN")
 else:
-    print("ODD") ```
+    print("ODD") 
    
-    
+  ````  
 ## Output
 <img width="1042" height="435" alt="Screenshot 2026-12-20 184824" src="https://github.com/user-attachments/assets/e0fb8dc4-a8da-4417-8090-464ce6dd8465" />
 
